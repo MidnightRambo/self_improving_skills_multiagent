@@ -1,0 +1,8 @@
+{
+  "agents": ["frontend", "backend"],
+  "curator": {
+    "interval_seconds": 300,
+    "model": "sonnet",
+    "max_digest_chars": 60000
+  }
+}
